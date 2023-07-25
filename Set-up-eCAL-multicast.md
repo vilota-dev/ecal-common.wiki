@@ -3,7 +3,8 @@ Sudo apt install net-tools
 ```
 To enable ecal cloud: 
 ```
-Sudo nano /etc/ecal/ecal.ini 
+For Windows: C:\ProgramData\eCAL\ecal.ini
+For Ubuntu:Sudo nano /etc/ecal/ecal.ini 
 [network] 
 	network_enabled           = true 
 	multicast_ttl             = 2 
