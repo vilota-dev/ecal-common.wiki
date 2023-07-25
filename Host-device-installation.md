@@ -36,7 +36,6 @@
 # Build ecal-common
 
     git -C ecal-common submodule update --init --recursive
-    gcc -Q --help=target # check gcc flags
     cd ecal-common/cpp
     cmake -S. -Bbuild
     cmake --build build -j4
