@@ -2,7 +2,7 @@
 
 ***
 
-for cpp
+### for cpp
 
     curl -O https://capnproto.org/capnproto-c++-0.10.3.tar.gz
     tar zxf capnproto-c++-0.10.3.tar.gz
@@ -11,7 +11,7 @@ for cpp
     make -j6 check
     sudo make install
 
-or
+    or
 
     git clone https://github.com/capnproto/capnproto.git capnproto
     cd capnproto/c++
