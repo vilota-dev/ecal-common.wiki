@@ -47,7 +47,7 @@
     sudo apt install libopencv-dev
     sudo apt install libeigen3-dev
 
-# Build ecal-common
+# Build ecal-common CPP API
 
     git clone https://github.com/vilota-dev/ecal-common.git
     git -C ecal-common submodule update --init --recursive
