@@ -1,3 +1,15 @@
+# Install Curl
+
+    sudo apt install curl
+    
+# Install g++ and cmake
+
+    sudo apt install build-essentials
+   
+# Install cmake
+
+    sudo apt install cmake
+
 # Install CapnProto
 
 ### for cpp
