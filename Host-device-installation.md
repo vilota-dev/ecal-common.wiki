@@ -27,3 +27,16 @@
 
     sudo apt install python3 python3-pip
     sudo apt install python3-ecal5
+
+# Install OpenCV
+
+    sudo apt install libopencv-dev
+    sudo apt install libeigen3-dev
+
+# Build ecal-common
+
+    git -C ecal-common submodule update --init --recursive
+    gcc -Q --help=target # check gcc flags
+    cd ecal-common/cpp
+    cmake -S. -Bbuild
+    cmake --build build -j4
