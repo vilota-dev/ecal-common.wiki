@@ -29,7 +29,7 @@
 
 ### for cpp
 
-    sudo add-apt-repository ppa:ecal/ecal-latest
+    sudo add-apt-repository ppa:ecal/ecal-5.11
     sudo apt-get update
     sudo apt-get install ecal
 
