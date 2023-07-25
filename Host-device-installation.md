@@ -27,6 +27,8 @@
 
 # Install eCAL
 
+### alternatively can download the deb directly from PPA from https://launchpad.net/~ecal/+archive/ubuntu/ecal-5.11/+packages
+
 ### for cpp
 
     sudo add-apt-repository ppa:ecal/ecal-5.11
