@@ -35,6 +35,7 @@
 
 # Build ecal-common
 
+    git clone https://github.com/vilota-dev/ecal-common.git
     git -C ecal-common submodule update --init --recursive
     cd ecal-common/cpp
     cmake -S. -Bbuild
