@@ -17,7 +17,7 @@ sudo apt install cmake
     tar zxf capnproto-c++-0.10.3.tar.gz
     cd capnproto-c++-0.10.3
     ./configure
-    make -j6 check
+    make -j6 #check
     sudo make install
 
 ### for python
