@@ -5,10 +5,6 @@
 # Install g++ and cmake
 
     sudo apt install build-essential
-   
-# Install cmake
-
-    sudo apt install cmake
 
 # Install CapnProto
 
