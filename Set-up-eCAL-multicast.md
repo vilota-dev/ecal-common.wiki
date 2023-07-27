@@ -1,5 +1,5 @@
 ```
-Sudo apt install net-tools 
+sudo apt install net-tools 
 ```
 Device with GUI can follow https://eclipse-ecal.github.io/ecal/getting_started/cloud.html#getting-started-cloud else CLI can follow the following
 
@@ -13,7 +13,7 @@ For Ubuntu: Sudo nano /etc/ecal/ecal.ini
 ```
 ```
 nmcli device show 
-Sudo nmcli connection edit <GENERAL.CONNECTION> 
+sudo nmcli connection edit <GENERAL.CONNECTION> 
 ```
 ### Inside nmcli: 
 ```
