@@ -4,7 +4,7 @@
     
 # Install g++ and cmake
 
-    sudo apt install build-essentials
+    sudo apt install build-essential
    
 # Install cmake
 
